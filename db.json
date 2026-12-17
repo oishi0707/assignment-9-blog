@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "A small reminder to keep creating",
+      "author": "Alex Morgan",
+      "content": "Creativity grows when we make room for it. You do not need a perfect plan, expensive equipment, or a completely free afternoon to begin. Start with one small idea, give it your attention, and let the next step become clearer as you go.\n\nSome days the result will be brilliant. Other days it will simply teach you what to try differently next time. Both kinds of days count. The important thing is to keep showing up, stay curious, and enjoy the process of making something of your own.",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "videoUrls": [],
+      "createdAt": "2026-12-12T09:30:00.000Z",
+      "updatedAt": "2026-12-12T09:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "A beginner's guide to a better morning",
+      "author": "Jamie Lee",
+      "content": "A good morning does not have to be complicated. Prepare one or two things the night before, keep your phone away for the first few minutes, drink some water, and choose one important task for the day.\n\nBuild a routine that fits your real life instead of copying someone else's schedule. A simple habit that you can repeat is more useful than an ambitious routine that lasts only two days.",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "videoUrls": [],
+      "createdAt": "2026-12-10T06:45:00.000Z",
+      "updatedAt": "2026-12-10T06:45:00.000Z"
+    }
+  ]
+}
